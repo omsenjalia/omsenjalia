@@ -17,10 +17,10 @@
 
 <img src="assets/header-random.svg" width="100%" alt="Random picks">
 
-<a href="https://github.com/omsenjalia/forg-globe"><img src="assets/random-1.svg" width="49%" alt="forg-globe"></a>
-<a href="https://github.com/omsenjalia/claude-export"><img src="assets/random-2.svg" width="49%" alt="claude-export"></a>
-<a href="https://github.com/omsenjalia/docker-debain"><img src="assets/random-3.svg" width="49%" alt="docker-debain"></a>
-<a href="https://github.com/omsenjalia/claude-latex"><img src="assets/random-4.svg" width="49%" alt="claude-latex"></a>
+<a href="https://github.com/omsenjalia/hackpreneur"><img src="assets/random-1.svg" width="49%" alt="hackpreneur"></a>
+<a href="https://github.com/omsenjalia/classmate-hub"><img src="assets/random-2.svg" width="49%" alt="classmate-hub"></a>
+<a href="https://github.com/omsenjalia/dotfiles-1"><img src="assets/random-3.svg" width="49%" alt="dotfiles-1"></a>
+<a href="https://github.com/omsenjalia/nixconfig"><img src="assets/random-4.svg" width="49%" alt="nixconfig"></a>
 
 <img src="assets/metro.svg" width="100%" alt="Commit metro">
 
