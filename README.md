@@ -17,10 +17,10 @@
 
 <img src="assets/header-random.svg" width="100%" alt="Random picks">
 
-<a href="https://github.com/omsenjalia/weathergpt"><img src="assets/random-1.svg" width="49%" alt="weathergpt"></a>
-<a href="https://github.com/omsenjalia/classmate-hub"><img src="assets/random-2.svg" width="49%" alt="classmate-hub"></a>
-<a href="https://github.com/omsenjalia/astro-docker-image"><img src="assets/random-3.svg" width="49%" alt="astro-docker-image"></a>
-<a href="https://github.com/omsenjalia/hackpreneur"><img src="assets/random-4.svg" width="49%" alt="hackpreneur"></a>
+<a href="https://github.com/omsenjalia/viral-shorts-kit"><img src="assets/random-1.svg" width="49%" alt="viral-shorts-kit"></a>
+<a href="https://github.com/omsenjalia/astro-web"><img src="assets/random-2.svg" width="49%" alt="astro-web"></a>
+<a href="https://github.com/omsenjalia/readio"><img src="assets/random-3.svg" width="49%" alt="readio"></a>
+<a href="https://github.com/omsenjalia/debain-openclaw"><img src="assets/random-4.svg" width="49%" alt="debain-openclaw"></a>
 
 <img src="assets/metro.svg" width="100%" alt="Commit metro">
 
