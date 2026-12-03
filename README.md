@@ -10,17 +10,17 @@
 
 <img src="assets/header-pinned.svg" width="100%" alt="Pinned projects">
 
-<a href="https://github.com/omsenjalia/configs-ml4w"><img src="assets/pinned-1.svg" width="49%" alt="configs-ml4w"></a>
-<a href="https://github.com/omsenjalia/discord"><img src="assets/pinned-2.svg" width="49%" alt="discord"></a>
-<a href="https://github.com/omsenjalia/ecom-web"><img src="assets/pinned-3.svg" width="49%" alt="ecom-web"></a>
-<a href="https://github.com/omsenjalia/guwahati-run"><img src="assets/pinned-4.svg" width="49%" alt="guwahati-run"></a>
+<a href="https://github.com/omsenjalia/dotfiles-1"><img src="assets/pinned-1.svg" width="49%" alt="dotfiles-1"></a>
+<a href="https://github.com/omsenjalia/configs-ml4w"><img src="assets/pinned-2.svg" width="49%" alt="configs-ml4w"></a>
+<a href="https://github.com/omsenjalia/discord"><img src="assets/pinned-3.svg" width="49%" alt="discord"></a>
+<a href="https://github.com/omsenjalia/ecom-web"><img src="assets/pinned-4.svg" width="49%" alt="ecom-web"></a>
 
 <img src="assets/header-random.svg" width="100%" alt="Random picks">
 
-<a href="https://github.com/omsenjalia/weathergpt"><img src="assets/random-1.svg" width="49%" alt="weathergpt"></a>
-<a href="https://github.com/omsenjalia/forg-globe"><img src="assets/random-2.svg" width="49%" alt="forg-globe"></a>
+<a href="https://github.com/omsenjalia/web"><img src="assets/random-1.svg" width="49%" alt="web"></a>
+<a href="https://github.com/omsenjalia/Lib-AI"><img src="assets/random-2.svg" width="49%" alt="Lib-AI"></a>
 <a href="https://github.com/omsenjalia/claude-latex"><img src="assets/random-3.svg" width="49%" alt="claude-latex"></a>
-<a href="https://github.com/omsenjalia/viral-shorts-kit"><img src="assets/random-4.svg" width="49%" alt="viral-shorts-kit"></a>
+<a href="https://github.com/omsenjalia/config"><img src="assets/random-4.svg" width="49%" alt="config"></a>
 
 <img src="assets/metro.svg" width="100%" alt="Commit metro">
 
