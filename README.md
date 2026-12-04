@@ -17,10 +17,10 @@
 
 <img src="assets/header-random.svg" width="100%" alt="Random picks">
 
-<a href="https://github.com/omsenjalia/web"><img src="assets/random-1.svg" width="49%" alt="web"></a>
-<a href="https://github.com/omsenjalia/Lib-AI"><img src="assets/random-2.svg" width="49%" alt="Lib-AI"></a>
-<a href="https://github.com/omsenjalia/claude-latex"><img src="assets/random-3.svg" width="49%" alt="claude-latex"></a>
-<a href="https://github.com/omsenjalia/config"><img src="assets/random-4.svg" width="49%" alt="config"></a>
+<a href="https://github.com/omsenjalia/ChatGPT-Discord"><img src="assets/random-1.svg" width="49%" alt="ChatGPT-Discord"></a>
+<a href="https://github.com/omsenjalia/classmate-hub"><img src="assets/random-2.svg" width="49%" alt="classmate-hub"></a>
+<a href="https://github.com/omsenjalia/weathergpt-android"><img src="assets/random-3.svg" width="49%" alt="weathergpt-android"></a>
+<a href="https://github.com/omsenjalia/krsnfiles"><img src="assets/random-4.svg" width="49%" alt="krsnfiles"></a>
 
 <img src="assets/metro.svg" width="100%" alt="Commit metro">
 
