@@ -17,10 +17,10 @@
 
 <img src="assets/header-random.svg" width="100%" alt="Random picks">
 
-<a href="https://github.com/omsenjalia/keyblur"><img src="assets/random-1.svg" width="49%" alt="keyblur"></a>
-<a href="https://github.com/omsenjalia/claude-export"><img src="assets/random-2.svg" width="49%" alt="claude-export"></a>
-<a href="https://github.com/omsenjalia/ChatGPT-Discord"><img src="assets/random-3.svg" width="49%" alt="ChatGPT-Discord"></a>
-<a href="https://github.com/omsenjalia/portrait-notes-book"><img src="assets/random-4.svg" width="49%" alt="portrait-notes-book"></a>
+<a href="https://github.com/omsenjalia/krsnfiles"><img src="assets/random-1.svg" width="49%" alt="krsnfiles"></a>
+<a href="https://github.com/omsenjalia/debain-openclaw"><img src="assets/random-2.svg" width="49%" alt="debain-openclaw"></a>
+<a href="https://github.com/omsenjalia/readio"><img src="assets/random-3.svg" width="49%" alt="readio"></a>
+<a href="https://github.com/omsenjalia/weathergpt"><img src="assets/random-4.svg" width="49%" alt="weathergpt"></a>
 
 <img src="assets/metro.svg" width="100%" alt="Commit metro">
 
