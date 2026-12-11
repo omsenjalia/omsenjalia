@@ -10,17 +10,17 @@
 
 <img src="assets/header-pinned.svg" width="100%" alt="Pinned projects">
 
-<a href="https://github.com/omsenjalia/ecom-web"><img src="assets/pinned-1.svg" width="49%" alt="ecom-web"></a>
-<a href="https://github.com/omsenjalia/notebook-next"><img src="assets/pinned-2.svg" width="49%" alt="notebook-next"></a>
-<a href="https://github.com/omsenjalia/Lib-AI"><img src="assets/pinned-3.svg" width="49%" alt="Lib-AI"></a>
-<a href="https://github.com/omsenjalia/viral-shorts-kit"><img src="assets/pinned-4.svg" width="49%" alt="viral-shorts-kit"></a>
+<a href="https://github.com/omsenjalia/hackpreneur"><img src="assets/pinned-1.svg" width="49%" alt="hackpreneur"></a>
+<a href="https://github.com/omsenjalia/guwahati-run"><img src="assets/pinned-2.svg" width="49%" alt="guwahati-run"></a>
+<a href="https://github.com/omsenjalia/viral-shorts-kit"><img src="assets/pinned-3.svg" width="49%" alt="viral-shorts-kit"></a>
+<a href="https://github.com/omsenjalia/Lib-AI"><img src="assets/pinned-4.svg" width="49%" alt="Lib-AI"></a>
 
 <img src="assets/header-random.svg" width="100%" alt="Random picks">
 
-<a href="https://github.com/omsenjalia/discord"><img src="assets/random-1.svg" width="49%" alt="discord"></a>
-<a href="https://github.com/omsenjalia/classmate-hub"><img src="assets/random-2.svg" width="49%" alt="classmate-hub"></a>
-<a href="https://github.com/omsenjalia/larp"><img src="assets/random-3.svg" width="49%" alt="larp"></a>
-<a href="https://github.com/omsenjalia/reddit-testing"><img src="assets/random-4.svg" width="49%" alt="reddit-testing"></a>
+<a href="https://github.com/omsenjalia/reddit-bot"><img src="assets/random-1.svg" width="49%" alt="reddit-bot"></a>
+<a href="https://github.com/omsenjalia/repobuddy"><img src="assets/random-2.svg" width="49%" alt="repobuddy"></a>
+<a href="https://github.com/omsenjalia/portrait-notes-book"><img src="assets/random-3.svg" width="49%" alt="portrait-notes-book"></a>
+<a href="https://github.com/omsenjalia/dotfiles-1"><img src="assets/random-4.svg" width="49%" alt="dotfiles-1"></a>
 
 <img src="assets/metro.svg" width="100%" alt="Commit metro">
 
