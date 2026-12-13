@@ -17,10 +17,10 @@
 
 <img src="assets/header-random.svg" width="100%" alt="Random picks">
 
-<a href="https://github.com/omsenjalia/vartaji-animation"><img src="assets/random-1.svg" width="49%" alt="vartaji-animation"></a>
-<a href="https://github.com/omsenjalia/weathergpt-android"><img src="assets/random-2.svg" width="49%" alt="weathergpt-android"></a>
-<a href="https://github.com/omsenjalia/repobuddy"><img src="assets/random-3.svg" width="49%" alt="repobuddy"></a>
-<a href="https://github.com/omsenjalia/krsnfiles"><img src="assets/random-4.svg" width="49%" alt="krsnfiles"></a>
+<a href="https://github.com/omsenjalia/configs-ml4w"><img src="assets/random-1.svg" width="49%" alt="configs-ml4w"></a>
+<a href="https://github.com/omsenjalia/portfolio-cf"><img src="assets/random-2.svg" width="49%" alt="portfolio-cf"></a>
+<a href="https://github.com/omsenjalia/notebook-next"><img src="assets/random-3.svg" width="49%" alt="notebook-next"></a>
+<a href="https://github.com/omsenjalia/reddit-testing"><img src="assets/random-4.svg" width="49%" alt="reddit-testing"></a>
 
 <img src="assets/metro.svg" width="100%" alt="Commit metro">
 
