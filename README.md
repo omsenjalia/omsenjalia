@@ -10,17 +10,17 @@
 
 <img src="assets/header-pinned.svg" width="100%" alt="Pinned projects">
 
-<a href="https://github.com/omsenjalia/hackpreneur"><img src="assets/pinned-1.svg" width="49%" alt="hackpreneur"></a>
+<a href="https://github.com/omsenjalia/guwahati-run"><img src="assets/pinned-1.svg" width="49%" alt="guwahati-run"></a>
 <a href="https://github.com/omsenjalia/viral-shorts-kit"><img src="assets/pinned-2.svg" width="49%" alt="viral-shorts-kit"></a>
-<a href="https://github.com/omsenjalia/guwahati-run"><img src="assets/pinned-3.svg" width="49%" alt="guwahati-run"></a>
+<a href="https://github.com/omsenjalia/hackpreneur"><img src="assets/pinned-3.svg" width="49%" alt="hackpreneur"></a>
 <a href="https://github.com/omsenjalia/Lib-AI"><img src="assets/pinned-4.svg" width="49%" alt="Lib-AI"></a>
 
 <img src="assets/header-random.svg" width="100%" alt="Random picks">
 
-<a href="https://github.com/omsenjalia/configs-ml4w"><img src="assets/random-1.svg" width="49%" alt="configs-ml4w"></a>
-<a href="https://github.com/omsenjalia/portfolio-cf"><img src="assets/random-2.svg" width="49%" alt="portfolio-cf"></a>
-<a href="https://github.com/omsenjalia/notebook-next"><img src="assets/random-3.svg" width="49%" alt="notebook-next"></a>
-<a href="https://github.com/omsenjalia/reddit-testing"><img src="assets/random-4.svg" width="49%" alt="reddit-testing"></a>
+<a href="https://github.com/omsenjalia/notebook-next"><img src="assets/random-1.svg" width="49%" alt="notebook-next"></a>
+<a href="https://github.com/omsenjalia/configs-ml4w"><img src="assets/random-2.svg" width="49%" alt="configs-ml4w"></a>
+<a href="https://github.com/omsenjalia/nixconfig"><img src="assets/random-3.svg" width="49%" alt="nixconfig"></a>
+<a href="https://github.com/omsenjalia/keyblur"><img src="assets/random-4.svg" width="49%" alt="keyblur"></a>
 
 <img src="assets/metro.svg" width="100%" alt="Commit metro">
 
