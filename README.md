@@ -11,16 +11,16 @@
 <img src="assets/header-pinned.svg" width="100%" alt="Pinned projects">
 
 <a href="https://github.com/omsenjalia/guwahati-run"><img src="assets/pinned-1.svg" width="49%" alt="guwahati-run"></a>
-<a href="https://github.com/omsenjalia/viral-shorts-kit"><img src="assets/pinned-2.svg" width="49%" alt="viral-shorts-kit"></a>
-<a href="https://github.com/omsenjalia/hackpreneur"><img src="assets/pinned-3.svg" width="49%" alt="hackpreneur"></a>
-<a href="https://github.com/omsenjalia/Lib-AI"><img src="assets/pinned-4.svg" width="49%" alt="Lib-AI"></a>
+<a href="https://github.com/omsenjalia/readio"><img src="assets/pinned-2.svg" width="49%" alt="readio"></a>
+<a href="https://github.com/omsenjalia/viral-shorts-kit"><img src="assets/pinned-3.svg" width="49%" alt="viral-shorts-kit"></a>
+<a href="https://github.com/omsenjalia/hackpreneur"><img src="assets/pinned-4.svg" width="49%" alt="hackpreneur"></a>
 
 <img src="assets/header-random.svg" width="100%" alt="Random picks">
 
-<a href="https://github.com/omsenjalia/bvm-endsem-papers"><img src="assets/random-1.svg" width="49%" alt="bvm-endsem-papers"></a>
-<a href="https://github.com/omsenjalia/ecom-web"><img src="assets/random-2.svg" width="49%" alt="ecom-web"></a>
-<a href="https://github.com/omsenjalia/astro-docker-image"><img src="assets/random-3.svg" width="49%" alt="astro-docker-image"></a>
-<a href="https://github.com/omsenjalia/astro-web"><img src="assets/random-4.svg" width="49%" alt="astro-web"></a>
+<a href="https://github.com/omsenjalia/docker-debain"><img src="assets/random-1.svg" width="49%" alt="docker-debain"></a>
+<a href="https://github.com/omsenjalia/portfolio-cf"><img src="assets/random-2.svg" width="49%" alt="portfolio-cf"></a>
+<a href="https://github.com/omsenjalia/Blog-cf"><img src="assets/random-3.svg" width="49%" alt="Blog-cf"></a>
+<a href="https://github.com/omsenjalia/forg-globe"><img src="assets/random-4.svg" width="49%" alt="forg-globe"></a>
 
 <img src="assets/metro.svg" width="100%" alt="Commit metro">
 
