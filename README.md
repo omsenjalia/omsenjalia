@@ -12,15 +12,15 @@
 
 <a href="https://github.com/omsenjalia/guwahati-run"><img src="assets/pinned-1.svg" width="49%" alt="guwahati-run"></a>
 <a href="https://github.com/omsenjalia/readio"><img src="assets/pinned-2.svg" width="49%" alt="readio"></a>
-<a href="https://github.com/omsenjalia/viral-shorts-kit"><img src="assets/pinned-3.svg" width="49%" alt="viral-shorts-kit"></a>
-<a href="https://github.com/omsenjalia/hackpreneur"><img src="assets/pinned-4.svg" width="49%" alt="hackpreneur"></a>
+<a href="https://github.com/omsenjalia/notebook-next"><img src="assets/pinned-3.svg" width="49%" alt="notebook-next"></a>
+<a href="https://github.com/omsenjalia/viral-shorts-kit"><img src="assets/pinned-4.svg" width="49%" alt="viral-shorts-kit"></a>
 
 <img src="assets/header-random.svg" width="100%" alt="Random picks">
 
-<a href="https://github.com/omsenjalia/docker-debain"><img src="assets/random-1.svg" width="49%" alt="docker-debain"></a>
-<a href="https://github.com/omsenjalia/portfolio-cf"><img src="assets/random-2.svg" width="49%" alt="portfolio-cf"></a>
-<a href="https://github.com/omsenjalia/Blog-cf"><img src="assets/random-3.svg" width="49%" alt="Blog-cf"></a>
-<a href="https://github.com/omsenjalia/forg-globe"><img src="assets/random-4.svg" width="49%" alt="forg-globe"></a>
+<a href="https://github.com/omsenjalia/weathergpt"><img src="assets/random-1.svg" width="49%" alt="weathergpt"></a>
+<a href="https://github.com/omsenjalia/portrait-notes-book"><img src="assets/random-2.svg" width="49%" alt="portrait-notes-book"></a>
+<a href="https://github.com/omsenjalia/docker-debain"><img src="assets/random-3.svg" width="49%" alt="docker-debain"></a>
+<a href="https://github.com/omsenjalia/nixconfig"><img src="assets/random-4.svg" width="49%" alt="nixconfig"></a>
 
 <img src="assets/metro.svg" width="100%" alt="Commit metro">
 
