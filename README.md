@@ -17,10 +17,10 @@
 
 <img src="assets/header-random.svg" width="100%" alt="Random picks">
 
-<a href="https://github.com/omsenjalia/larp"><img src="assets/random-1.svg" width="49%" alt="larp"></a>
-<a href="https://github.com/omsenjalia/Blog-cf"><img src="assets/random-2.svg" width="49%" alt="Blog-cf"></a>
-<a href="https://github.com/omsenjalia/skywave-remake"><img src="assets/random-3.svg" width="49%" alt="skywave-remake"></a>
-<a href="https://github.com/omsenjalia/debain-openclaw"><img src="assets/random-4.svg" width="49%" alt="debain-openclaw"></a>
+<a href="https://github.com/omsenjalia/forg-globe"><img src="assets/random-1.svg" width="49%" alt="forg-globe"></a>
+<a href="https://github.com/omsenjalia/reddit-bot"><img src="assets/random-2.svg" width="49%" alt="reddit-bot"></a>
+<a href="https://github.com/omsenjalia/repobuddy"><img src="assets/random-3.svg" width="49%" alt="repobuddy"></a>
+<a href="https://github.com/omsenjalia/configs-ml4w"><img src="assets/random-4.svg" width="49%" alt="configs-ml4w"></a>
 
 <img src="assets/metro.svg" width="100%" alt="Commit metro">
 
