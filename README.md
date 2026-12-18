@@ -17,10 +17,10 @@
 
 <img src="assets/header-random.svg" width="100%" alt="Random picks">
 
-<a href="https://github.com/omsenjalia/classmate-hub"><img src="assets/random-1.svg" width="49%" alt="classmate-hub"></a>
-<a href="https://github.com/omsenjalia/portrait-notes-book"><img src="assets/random-2.svg" width="49%" alt="portrait-notes-book"></a>
-<a href="https://github.com/omsenjalia/keyblur"><img src="assets/random-3.svg" width="49%" alt="keyblur"></a>
-<a href="https://github.com/omsenjalia/skywave-remake"><img src="assets/random-4.svg" width="49%" alt="skywave-remake"></a>
+<a href="https://github.com/omsenjalia/docker-debain"><img src="assets/random-1.svg" width="49%" alt="docker-debain"></a>
+<a href="https://github.com/omsenjalia/Blog-cf"><img src="assets/random-2.svg" width="49%" alt="Blog-cf"></a>
+<a href="https://github.com/omsenjalia/nixconfig"><img src="assets/random-3.svg" width="49%" alt="nixconfig"></a>
+<a href="https://github.com/omsenjalia/reddit-bot"><img src="assets/random-4.svg" width="49%" alt="reddit-bot"></a>
 
 <img src="assets/metro.svg" width="100%" alt="Commit metro">
 
