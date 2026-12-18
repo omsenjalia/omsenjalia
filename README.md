@@ -17,10 +17,10 @@
 
 <img src="assets/header-random.svg" width="100%" alt="Random picks">
 
-<a href="https://github.com/omsenjalia/debain-openclaw"><img src="assets/random-1.svg" width="49%" alt="debain-openclaw"></a>
-<a href="https://github.com/omsenjalia/web"><img src="assets/random-2.svg" width="49%" alt="web"></a>
-<a href="https://github.com/omsenjalia/claude-export"><img src="assets/random-3.svg" width="49%" alt="claude-export"></a>
-<a href="https://github.com/omsenjalia/vartaji-animation"><img src="assets/random-4.svg" width="49%" alt="vartaji-animation"></a>
+<a href="https://github.com/omsenjalia/claude-latex"><img src="assets/random-1.svg" width="49%" alt="claude-latex"></a>
+<a href="https://github.com/omsenjalia/reddit-bot"><img src="assets/random-2.svg" width="49%" alt="reddit-bot"></a>
+<a href="https://github.com/omsenjalia/larp"><img src="assets/random-3.svg" width="49%" alt="larp"></a>
+<a href="https://github.com/omsenjalia/configs-ml4w"><img src="assets/random-4.svg" width="49%" alt="configs-ml4w"></a>
 
 <img src="assets/metro.svg" width="100%" alt="Commit metro">
 
