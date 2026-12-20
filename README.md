@@ -10,17 +10,17 @@
 
 <img src="assets/header-pinned.svg" width="100%" alt="Pinned projects">
 
-<a href="https://github.com/omsenjalia/edit.it"><img src="assets/pinned-1.svg" width="49%" alt="edit.it"></a>
-<a href="https://github.com/omsenjalia/vlog-engine"><img src="assets/pinned-2.svg" width="49%" alt="vlog-engine"></a>
-<a href="https://github.com/omsenjalia/guwahati-run"><img src="assets/pinned-3.svg" width="49%" alt="guwahati-run"></a>
-<a href="https://github.com/omsenjalia/readio"><img src="assets/pinned-4.svg" width="49%" alt="readio"></a>
+<a href="https://github.com/omsenjalia/discord"><img src="assets/pinned-1.svg" width="49%" alt="discord"></a>
+<a href="https://github.com/omsenjalia/edit.it"><img src="assets/pinned-2.svg" width="49%" alt="edit.it"></a>
+<a href="https://github.com/omsenjalia/vlog-engine"><img src="assets/pinned-3.svg" width="49%" alt="vlog-engine"></a>
+<a href="https://github.com/omsenjalia/guwahati-run"><img src="assets/pinned-4.svg" width="49%" alt="guwahati-run"></a>
 
 <img src="assets/header-random.svg" width="100%" alt="Random picks">
 
-<a href="https://github.com/omsenjalia/docker-debain"><img src="assets/random-1.svg" width="49%" alt="docker-debain"></a>
-<a href="https://github.com/omsenjalia/nixconfig"><img src="assets/random-2.svg" width="49%" alt="nixconfig"></a>
-<a href="https://github.com/omsenjalia/astro-web"><img src="assets/random-3.svg" width="49%" alt="astro-web"></a>
-<a href="https://github.com/omsenjalia/larp"><img src="assets/random-4.svg" width="49%" alt="larp"></a>
+<a href="https://github.com/omsenjalia/forg-globe"><img src="assets/random-1.svg" width="49%" alt="forg-globe"></a>
+<a href="https://github.com/omsenjalia/debain-openclaw"><img src="assets/random-2.svg" width="49%" alt="debain-openclaw"></a>
+<a href="https://github.com/omsenjalia/ChatGPT-Discord"><img src="assets/random-3.svg" width="49%" alt="ChatGPT-Discord"></a>
+<a href="https://github.com/omsenjalia/nixconfig"><img src="assets/random-4.svg" width="49%" alt="nixconfig"></a>
 
 <img src="assets/metro.svg" width="100%" alt="Commit metro">
 
