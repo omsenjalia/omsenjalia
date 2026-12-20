@@ -17,10 +17,10 @@
 
 <img src="assets/header-random.svg" width="100%" alt="Random picks">
 
-<a href="https://github.com/omsenjalia/portrait-notes-book"><img src="assets/random-1.svg" width="49%" alt="portrait-notes-book"></a>
-<a href="https://github.com/omsenjalia/hackpreneur"><img src="assets/random-2.svg" width="49%" alt="hackpreneur"></a>
-<a href="https://github.com/omsenjalia/Blog-cf"><img src="assets/random-3.svg" width="49%" alt="Blog-cf"></a>
-<a href="https://github.com/omsenjalia/keyblur"><img src="assets/random-4.svg" width="49%" alt="keyblur"></a>
+<a href="https://github.com/omsenjalia/astro-docker-image"><img src="assets/random-1.svg" width="49%" alt="astro-docker-image"></a>
+<a href="https://github.com/omsenjalia/portfolio-cf"><img src="assets/random-2.svg" width="49%" alt="portfolio-cf"></a>
+<a href="https://github.com/omsenjalia/Lib-AI"><img src="assets/random-3.svg" width="49%" alt="Lib-AI"></a>
+<a href="https://github.com/omsenjalia/portrait-notes-book"><img src="assets/random-4.svg" width="49%" alt="portrait-notes-book"></a>
 
 <img src="assets/metro.svg" width="100%" alt="Commit metro">
 
