@@ -10,17 +10,17 @@
 
 <img src="assets/header-pinned.svg" width="100%" alt="Pinned projects">
 
-<a href="https://github.com/omsenjalia/discord"><img src="assets/pinned-1.svg" width="49%" alt="discord"></a>
-<a href="https://github.com/omsenjalia/edit.it"><img src="assets/pinned-2.svg" width="49%" alt="edit.it"></a>
-<a href="https://github.com/omsenjalia/vlog-engine"><img src="assets/pinned-3.svg" width="49%" alt="vlog-engine"></a>
-<a href="https://github.com/omsenjalia/guwahati-run"><img src="assets/pinned-4.svg" width="49%" alt="guwahati-run"></a>
+<a href="https://github.com/omsenjalia/viral-shorts-kit"><img src="assets/pinned-1.svg" width="49%" alt="viral-shorts-kit"></a>
+<a href="https://github.com/omsenjalia/guwahati-run"><img src="assets/pinned-2.svg" width="49%" alt="guwahati-run"></a>
+<a href="https://github.com/omsenjalia/Lib-AI"><img src="assets/pinned-3.svg" width="49%" alt="Lib-AI"></a>
+<a href="https://github.com/omsenjalia/discord"><img src="assets/pinned-4.svg" width="49%" alt="discord"></a>
 
 <img src="assets/header-random.svg" width="100%" alt="Random picks">
 
-<a href="https://github.com/omsenjalia/docker-debain"><img src="assets/random-1.svg" width="49%" alt="docker-debain"></a>
-<a href="https://github.com/omsenjalia/portrait-notes-book"><img src="assets/random-2.svg" width="49%" alt="portrait-notes-book"></a>
-<a href="https://github.com/omsenjalia/vartaji-animation"><img src="assets/random-3.svg" width="49%" alt="vartaji-animation"></a>
-<a href="https://github.com/omsenjalia/repobuddy"><img src="assets/random-4.svg" width="49%" alt="repobuddy"></a>
+<a href="https://github.com/omsenjalia/forg-globe"><img src="assets/random-1.svg" width="49%" alt="forg-globe"></a>
+<a href="https://github.com/omsenjalia/astro-web"><img src="assets/random-2.svg" width="49%" alt="astro-web"></a>
+<a href="https://github.com/omsenjalia/configs-ml4w"><img src="assets/random-3.svg" width="49%" alt="configs-ml4w"></a>
+<a href="https://github.com/omsenjalia/keyblur"><img src="assets/random-4.svg" width="49%" alt="keyblur"></a>
 
 <img src="assets/metro.svg" width="100%" alt="Commit metro">
 
