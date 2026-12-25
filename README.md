@@ -10,17 +10,17 @@
 
 <img src="assets/header-pinned.svg" width="100%" alt="Pinned projects">
 
-<a href="https://github.com/omsenjalia/ecom-web"><img src="assets/pinned-1.svg" width="49%" alt="ecom-web"></a>
-<a href="https://github.com/omsenjalia/viral-shorts-kit"><img src="assets/pinned-2.svg" width="49%" alt="viral-shorts-kit"></a>
-<a href="https://github.com/omsenjalia/guwahati-run"><img src="assets/pinned-3.svg" width="49%" alt="guwahati-run"></a>
-<a href="https://github.com/omsenjalia/Lib-AI"><img src="assets/pinned-4.svg" width="49%" alt="Lib-AI"></a>
+<a href="https://github.com/omsenjalia/learneasy"><img src="assets/pinned-1.svg" width="49%" alt="learneasy"></a>
+<a href="https://github.com/omsenjalia/ecom-web"><img src="assets/pinned-2.svg" width="49%" alt="ecom-web"></a>
+<a href="https://github.com/omsenjalia/viral-shorts-kit"><img src="assets/pinned-3.svg" width="49%" alt="viral-shorts-kit"></a>
+<a href="https://github.com/omsenjalia/guwahati-run"><img src="assets/pinned-4.svg" width="49%" alt="guwahati-run"></a>
 
 <img src="assets/header-random.svg" width="100%" alt="Random picks">
 
-<a href="https://github.com/omsenjalia/larp"><img src="assets/random-1.svg" width="49%" alt="larp"></a>
+<a href="https://github.com/omsenjalia/Lib-AI"><img src="assets/random-1.svg" width="49%" alt="Lib-AI"></a>
 <a href="https://github.com/omsenjalia/skywave-remake"><img src="assets/random-2.svg" width="49%" alt="skywave-remake"></a>
-<a href="https://github.com/omsenjalia/bvm-endsem-papers"><img src="assets/random-3.svg" width="49%" alt="bvm-endsem-papers"></a>
-<a href="https://github.com/omsenjalia/repobuddy"><img src="assets/random-4.svg" width="49%" alt="repobuddy"></a>
+<a href="https://github.com/omsenjalia/web"><img src="assets/random-3.svg" width="49%" alt="web"></a>
+<a href="https://github.com/omsenjalia/astro-docker-image"><img src="assets/random-4.svg" width="49%" alt="astro-docker-image"></a>
 
 <img src="assets/metro.svg" width="100%" alt="Commit metro">
 
