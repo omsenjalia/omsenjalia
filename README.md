@@ -18,9 +18,9 @@
 <img src="assets/header-random.svg" width="100%" alt="Random picks">
 
 <a href="https://github.com/omsenjalia/Lib-AI"><img src="assets/random-1.svg" width="49%" alt="Lib-AI"></a>
-<a href="https://github.com/omsenjalia/skywave-remake"><img src="assets/random-2.svg" width="49%" alt="skywave-remake"></a>
-<a href="https://github.com/omsenjalia/web"><img src="assets/random-3.svg" width="49%" alt="web"></a>
-<a href="https://github.com/omsenjalia/astro-docker-image"><img src="assets/random-4.svg" width="49%" alt="astro-docker-image"></a>
+<a href="https://github.com/omsenjalia/configs-ml4w"><img src="assets/random-2.svg" width="49%" alt="configs-ml4w"></a>
+<a href="https://github.com/omsenjalia/repobuddy"><img src="assets/random-3.svg" width="49%" alt="repobuddy"></a>
+<a href="https://github.com/omsenjalia/hackpreneur"><img src="assets/random-4.svg" width="49%" alt="hackpreneur"></a>
 
 <img src="assets/metro.svg" width="100%" alt="Commit metro">
 
