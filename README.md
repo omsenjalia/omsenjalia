@@ -17,10 +17,10 @@
 
 <img src="assets/header-random.svg" width="100%" alt="Random picks">
 
-<a href="https://github.com/omsenjalia/ChatGPT-Discord"><img src="assets/random-1.svg" width="49%" alt="ChatGPT-Discord"></a>
-<a href="https://github.com/omsenjalia/notebook-next"><img src="assets/random-2.svg" width="49%" alt="notebook-next"></a>
-<a href="https://github.com/omsenjalia/configs-ml4w"><img src="assets/random-3.svg" width="49%" alt="configs-ml4w"></a>
-<a href="https://github.com/omsenjalia/reddit-testing"><img src="assets/random-4.svg" width="49%" alt="reddit-testing"></a>
+<a href="https://github.com/omsenjalia/reddit-testing"><img src="assets/random-1.svg" width="49%" alt="reddit-testing"></a>
+<a href="https://github.com/omsenjalia/edit.it"><img src="assets/random-2.svg" width="49%" alt="edit.it"></a>
+<a href="https://github.com/omsenjalia/docker-debain"><img src="assets/random-3.svg" width="49%" alt="docker-debain"></a>
+<a href="https://github.com/omsenjalia/discord"><img src="assets/random-4.svg" width="49%" alt="discord"></a>
 
 <img src="assets/metro.svg" width="100%" alt="Commit metro">
 
