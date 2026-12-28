@@ -10,17 +10,17 @@
 
 <img src="assets/header-pinned.svg" width="100%" alt="Pinned projects">
 
-<a href="https://github.com/omsenjalia/learneasy"><img src="assets/pinned-1.svg" width="49%" alt="learneasy"></a>
-<a href="https://github.com/omsenjalia/ecom-web"><img src="assets/pinned-2.svg" width="49%" alt="ecom-web"></a>
-<a href="https://github.com/omsenjalia/viral-shorts-kit"><img src="assets/pinned-3.svg" width="49%" alt="viral-shorts-kit"></a>
-<a href="https://github.com/omsenjalia/guwahati-run"><img src="assets/pinned-4.svg" width="49%" alt="guwahati-run"></a>
+<a href="https://github.com/omsenjalia/explainer-2d"><img src="assets/pinned-1.svg" width="49%" alt="explainer-2d"></a>
+<a href="https://github.com/omsenjalia/learneasy"><img src="assets/pinned-2.svg" width="49%" alt="learneasy"></a>
+<a href="https://github.com/omsenjalia/ecom-web"><img src="assets/pinned-3.svg" width="49%" alt="ecom-web"></a>
+<a href="https://github.com/omsenjalia/viral-shorts-kit"><img src="assets/pinned-4.svg" width="49%" alt="viral-shorts-kit"></a>
 
 <img src="assets/header-random.svg" width="100%" alt="Random picks">
 
-<a href="https://github.com/omsenjalia/classmate-hub"><img src="assets/random-1.svg" width="49%" alt="classmate-hub"></a>
-<a href="https://github.com/omsenjalia/skywave-remake"><img src="assets/random-2.svg" width="49%" alt="skywave-remake"></a>
-<a href="https://github.com/omsenjalia/Lib-AI"><img src="assets/random-3.svg" width="49%" alt="Lib-AI"></a>
-<a href="https://github.com/omsenjalia/dotfiles-1"><img src="assets/random-4.svg" width="49%" alt="dotfiles-1"></a>
+<a href="https://github.com/omsenjalia/reddit-bot"><img src="assets/random-1.svg" width="49%" alt="reddit-bot"></a>
+<a href="https://github.com/omsenjalia/dotfiles-1"><img src="assets/random-2.svg" width="49%" alt="dotfiles-1"></a>
+<a href="https://github.com/omsenjalia/vlog-engine"><img src="assets/random-3.svg" width="49%" alt="vlog-engine"></a>
+<a href="https://github.com/omsenjalia/reddit-testing"><img src="assets/random-4.svg" width="49%" alt="reddit-testing"></a>
 
 <img src="assets/metro.svg" width="100%" alt="Commit metro">
 
