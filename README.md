@@ -10,17 +10,17 @@
 
 <img src="assets/header-pinned.svg" width="100%" alt="Pinned projects">
 
-<a href="https://github.com/omsenjalia/learneasy"><img src="assets/pinned-1.svg" width="49%" alt="learneasy"></a>
-<a href="https://github.com/omsenjalia/hackpreneur"><img src="assets/pinned-2.svg" width="49%" alt="hackpreneur"></a>
-<a href="https://github.com/omsenjalia/explainer-2d"><img src="assets/pinned-3.svg" width="49%" alt="explainer-2d"></a>
-<a href="https://github.com/omsenjalia/guwahati-run"><img src="assets/pinned-4.svg" width="49%" alt="guwahati-run"></a>
+<a href="https://github.com/omsenjalia/notebook-next"><img src="assets/pinned-1.svg" width="49%" alt="notebook-next"></a>
+<a href="https://github.com/omsenjalia/Lib-AI"><img src="assets/pinned-2.svg" width="49%" alt="Lib-AI"></a>
+<a href="https://github.com/omsenjalia/guwahati-run"><img src="assets/pinned-3.svg" width="49%" alt="guwahati-run"></a>
+<a href="https://github.com/omsenjalia/learneasy"><img src="assets/pinned-4.svg" width="49%" alt="learneasy"></a>
 
 <img src="assets/header-random.svg" width="100%" alt="Random picks">
 
-<a href="https://github.com/omsenjalia/claude-export"><img src="assets/random-1.svg" width="49%" alt="claude-export"></a>
-<a href="https://github.com/omsenjalia/docker-debain"><img src="assets/random-2.svg" width="49%" alt="docker-debain"></a>
-<a href="https://github.com/omsenjalia/repobuddy"><img src="assets/random-3.svg" width="49%" alt="repobuddy"></a>
-<a href="https://github.com/omsenjalia/forg-globe"><img src="assets/random-4.svg" width="49%" alt="forg-globe"></a>
+<a href="https://github.com/omsenjalia/ecom-web"><img src="assets/random-1.svg" width="49%" alt="ecom-web"></a>
+<a href="https://github.com/omsenjalia/classmate-hub"><img src="assets/random-2.svg" width="49%" alt="classmate-hub"></a>
+<a href="https://github.com/omsenjalia/ChatGPT-Discord"><img src="assets/random-3.svg" width="49%" alt="ChatGPT-Discord"></a>
+<a href="https://github.com/omsenjalia/debain-openclaw"><img src="assets/random-4.svg" width="49%" alt="debain-openclaw"></a>
 
 <img src="assets/metro.svg" width="100%" alt="Commit metro">
 
