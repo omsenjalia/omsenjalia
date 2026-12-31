@@ -10,17 +10,17 @@
 
 <img src="assets/header-pinned.svg" width="100%" alt="Pinned projects">
 
-<a href="https://github.com/omsenjalia/notebook-next"><img src="assets/pinned-1.svg" width="49%" alt="notebook-next"></a>
-<a href="https://github.com/omsenjalia/Lib-AI"><img src="assets/pinned-2.svg" width="49%" alt="Lib-AI"></a>
-<a href="https://github.com/omsenjalia/guwahati-run"><img src="assets/pinned-3.svg" width="49%" alt="guwahati-run"></a>
-<a href="https://github.com/omsenjalia/learneasy"><img src="assets/pinned-4.svg" width="49%" alt="learneasy"></a>
+<a href="https://github.com/omsenjalia/learneasy"><img src="assets/pinned-1.svg" width="49%" alt="learneasy"></a>
+<a href="https://github.com/omsenjalia/notebook-next"><img src="assets/pinned-2.svg" width="49%" alt="notebook-next"></a>
+<a href="https://github.com/omsenjalia/Lib-AI"><img src="assets/pinned-3.svg" width="49%" alt="Lib-AI"></a>
+<a href="https://github.com/omsenjalia/guwahati-run"><img src="assets/pinned-4.svg" width="49%" alt="guwahati-run"></a>
 
 <img src="assets/header-random.svg" width="100%" alt="Random picks">
 
-<a href="https://github.com/omsenjalia/ecom-web"><img src="assets/random-1.svg" width="49%" alt="ecom-web"></a>
-<a href="https://github.com/omsenjalia/classmate-hub"><img src="assets/random-2.svg" width="49%" alt="classmate-hub"></a>
-<a href="https://github.com/omsenjalia/ChatGPT-Discord"><img src="assets/random-3.svg" width="49%" alt="ChatGPT-Discord"></a>
-<a href="https://github.com/omsenjalia/debain-openclaw"><img src="assets/random-4.svg" width="49%" alt="debain-openclaw"></a>
+<a href="https://github.com/omsenjalia/classmate-hub"><img src="assets/random-1.svg" width="49%" alt="classmate-hub"></a>
+<a href="https://github.com/omsenjalia/portrait-notes-book"><img src="assets/random-2.svg" width="49%" alt="portrait-notes-book"></a>
+<a href="https://github.com/omsenjalia/Blog-cf"><img src="assets/random-3.svg" width="49%" alt="Blog-cf"></a>
+<a href="https://github.com/omsenjalia/ecom-web"><img src="assets/random-4.svg" width="49%" alt="ecom-web"></a>
 
 <img src="assets/metro.svg" width="100%" alt="Commit metro">
 
