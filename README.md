@@ -17,10 +17,10 @@
 
 <img src="assets/header-random.svg" width="100%" alt="Random picks">
 
-<a href="https://github.com/omsenjalia/classmate-hub"><img src="assets/random-1.svg" width="49%" alt="classmate-hub"></a>
-<a href="https://github.com/omsenjalia/portrait-notes-book"><img src="assets/random-2.svg" width="49%" alt="portrait-notes-book"></a>
-<a href="https://github.com/omsenjalia/Blog-cf"><img src="assets/random-3.svg" width="49%" alt="Blog-cf"></a>
-<a href="https://github.com/omsenjalia/ecom-web"><img src="assets/random-4.svg" width="49%" alt="ecom-web"></a>
+<a href="https://github.com/omsenjalia/configs-ml4w"><img src="assets/random-1.svg" width="49%" alt="configs-ml4w"></a>
+<a href="https://github.com/omsenjalia/explainer-2d"><img src="assets/random-2.svg" width="49%" alt="explainer-2d"></a>
+<a href="https://github.com/omsenjalia/bvm-endsem-papers"><img src="assets/random-3.svg" width="49%" alt="bvm-endsem-papers"></a>
+<a href="https://github.com/omsenjalia/hackpreneur"><img src="assets/random-4.svg" width="49%" alt="hackpreneur"></a>
 
 <img src="assets/metro.svg" width="100%" alt="Commit metro">
 
