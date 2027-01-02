@@ -10,17 +10,17 @@
 
 <img src="assets/header-pinned.svg" width="100%" alt="Pinned projects">
 
-<a href="https://github.com/omsenjalia/dotfiles-1"><img src="assets/pinned-1.svg" width="49%" alt="dotfiles-1"></a>
-<a href="https://github.com/omsenjalia/learneasy"><img src="assets/pinned-2.svg" width="49%" alt="learneasy"></a>
-<a href="https://github.com/omsenjalia/notebook-next"><img src="assets/pinned-3.svg" width="49%" alt="notebook-next"></a>
-<a href="https://github.com/omsenjalia/Lib-AI"><img src="assets/pinned-4.svg" width="49%" alt="Lib-AI"></a>
+<a href="https://github.com/omsenjalia/PawRescue"><img src="assets/pinned-1.svg" width="49%" alt="PawRescue"></a>
+<a href="https://github.com/omsenjalia/dotfiles-1"><img src="assets/pinned-2.svg" width="49%" alt="dotfiles-1"></a>
+<a href="https://github.com/omsenjalia/learneasy"><img src="assets/pinned-3.svg" width="49%" alt="learneasy"></a>
+<a href="https://github.com/omsenjalia/notebook-next"><img src="assets/pinned-4.svg" width="49%" alt="notebook-next"></a>
 
 <img src="assets/header-random.svg" width="100%" alt="Random picks">
 
-<a href="https://github.com/omsenjalia/keyblur"><img src="assets/random-1.svg" width="49%" alt="keyblur"></a>
-<a href="https://github.com/omsenjalia/reddit-bot"><img src="assets/random-2.svg" width="49%" alt="reddit-bot"></a>
-<a href="https://github.com/omsenjalia/vartaji-animation"><img src="assets/random-3.svg" width="49%" alt="vartaji-animation"></a>
-<a href="https://github.com/omsenjalia/bvm-endsem-papers"><img src="assets/random-4.svg" width="49%" alt="bvm-endsem-papers"></a>
+<a href="https://github.com/omsenjalia/vlog-engine"><img src="assets/random-1.svg" width="49%" alt="vlog-engine"></a>
+<a href="https://github.com/omsenjalia/nixconfig"><img src="assets/random-2.svg" width="49%" alt="nixconfig"></a>
+<a href="https://github.com/omsenjalia/explainer-2d"><img src="assets/random-3.svg" width="49%" alt="explainer-2d"></a>
+<a href="https://github.com/omsenjalia/Lib-AI"><img src="assets/random-4.svg" width="49%" alt="Lib-AI"></a>
 
 <img src="assets/metro.svg" width="100%" alt="Commit metro">
 
